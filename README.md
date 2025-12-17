@@ -1,4 +1,4 @@
-# Simple Social
+# Socially
 
 A full-stack social media platform built with FastAPI and Streamlit, featuring user authentication, media uploads, and a social feed.
 
